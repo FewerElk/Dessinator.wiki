@@ -26,3 +26,23 @@ For draw a broken line, you should click on the button
 ![multiligne](https://user-images.githubusercontent.com/120582916/219330052-0431b010-19ed-4136-9ab3-82ea4ebc171c.gif)
 or use the touch "b".
 Then, you have to click on the first point of the first line, and the preview start. For finish the line, you have to click again, but this time for select the second point of the first line. The line is created with the color selected, and you have to click again to finish an other line. For stop this, you have to reuse the button or the touch "b".
+
+***
+## V - Clear
+Draw is cool, but if you do an error, you have to reqtart all. But in 2023 years, we have awesome and useful fonctions who help us in this way.
+### 1 - Erasor
+For toggle on the erasor, you have to select the check button 
+![gommer](https://user-images.githubusercontent.com/120582916/219342017-0f78a53f-cb69-4eef-9428-877ae4f8b225.gif)
+. Then, with a motin of the mouse with a click, you can clear a part of your project. For toggle off this tool, you have to unselect the button.
+### 2 - Clear all
+The clear all tool allow to clear your project without miss. With it, you can't undo, so be careful ! 
+For use this tool, you have to click on the button
+![clear_all](https://user-images.githubusercontent.com/120582916/219342934-efe3536d-9c34-4341-bb58-3dcf5b05b797.gif)
+, and then you have a warning message, with a confirmation message. If you click on "yes", your project is clear.
+
+***
+## VI - Color
+With this app, you can chose the color of tour tools. For set it, you have to click on the button
+![colors](https://user-images.githubusercontent.com/120582916/219343573-8f171e41-baa1-432d-a23b-aafdc604368e.gif)
+, and you can select the color you want !
+Else, the default color is red.
