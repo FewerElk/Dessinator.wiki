@@ -3,7 +3,7 @@ When you have created a project, you maybe want to keep the project in memory, f
 ## Save a project
 For save a project, you have to, when you want, click on the button
 ![save](https://user-images.githubusercontent.com/120582916/219345033-179f0f28-ffe3-4b20-a915-3fec61712127.gif)
- or use Ctrl + s, who allw you to save your project like it is at this moment. Then you have to select the directory, and enter the name of the file (without the .pymage extention), and it is all ! Your project is in the memory of your device, at the place you selected !
+ or use Ctrl + s, who allow you to save your project like it is at this moment. Then you have to select the directory, and enter the name of the file (without the .pymage extention), and it is all ! Your project is in the memory of your device, at the place you selected !
 ## Open a project
 For open a project, you have to click on the button 
 ![open](https://user-images.githubusercontent.com/120582916/219345725-a21314ee-cafd-489c-a739-2d103a5291b0.gif)
